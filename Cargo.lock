@@ -87,7 +87,7 @@ dependencies = [
 
 [[package]]
 name = "gmod"
-version = "17.0.1"
+version = "17.0.2"
 dependencies = [
  "cfg_table",
  "cstr",
