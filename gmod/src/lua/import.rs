@@ -315,6 +315,7 @@ impl LuaShared {
 		crate::__private__gmod_rs__try_chained_open! {
 			crate::open_library_raw!("bin/linux64/lua_shared_srv.so"),
 			crate::open_library_raw!("bin/linux64/lua_shared.so"),
+			crate::open_library_raw!("garrysmod/bin/linux64/lua_shared_srv.so",
 			crate::open_library_raw!("garrysmod/bin/linux64/lua_shared.so")
 		}
 		.expect("Failed to find lua_shared.so or lua_shared_srv.so")
