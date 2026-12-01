@@ -1,6 +1,6 @@
 [package]
 name = "gmod"
-version = "17.0.2"
+version = "17.0.3"
 authors = ["William Venner <william@venner.io>"]
 edition = "2021"
 license = "MIT"
